@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "./design-tokens/index.css";
+
+body {
+  margin: 0;
+  background: var(--df-background);
+  font-family: var(--df-font-regular);
+}
+
+/* Time input clock icon: White50 (design system) */
+input[type="time"]::-webkit-calendar-picker-indicator {
+  filter: invert(1) opacity(0.5);
+}

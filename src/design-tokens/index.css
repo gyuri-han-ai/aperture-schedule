@@ -1,0 +1,51 @@
+/**
+ * Dragonfruit Design System - CSS Variables
+ * Use these in your components for design system consistency.
+ */
+
+@layer theme {
+  :root {
+    /* Backgrounds */
+    --df-black-01: #121212;
+    --df-black-05: #333333;
+    --df-background: #1c1c1c;
+    --df-black: #000000;
+
+    /* Neutrals */
+    --df-white: #ffffff;
+    --df-white-50: rgba(255, 255, 255, 0.5);
+
+    /* Primary palette */
+    --df-blue-06: #4499f7;
+    --df-blue-07: #127ef5;
+    --df-primary-blue: #0038ff;
+
+    --df-red-06: #f96e4c;
+    --df-orange-06: #ffa439;
+    --df-orange-07: #ff8c05;
+    --df-green-06: #62cd9f;
+    --df-green-07: #3dc087;
+    --df-yellow-06: #fdc73e;
+    --df-turquoise-06: #4bd7ce;
+    --df-purple-01: #e4e0ff;
+    --df-purple-05: #9180ff;
+    --df-purple-06: #7b66ff;
+    --df-magenta-06: #c95fe8;
+
+    /* Borders */
+    --df-border-subtle: rgba(255, 255, 255, 0.05);
+
+    /* Typography */
+    --df-font-regular: 'Inter', sans-serif;
+    --df-font-code: 'JetBrains Mono', monospace;
+    --df-size-body: 13px;
+    --df-size-caption: 12px;
+    --df-weight-caption: 400;
+    --df-size-h2: 16px;
+    --df-line-height-body: 19px;
+    --df-line-height-caption: 18px;
+    --df-weight-regular: 400;
+    --df-weight-medium: 500;
+    --df-weight-semibold: 600;
+  }
+}
